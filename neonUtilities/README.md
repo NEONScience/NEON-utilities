@@ -169,7 +169,12 @@ Disclaimer
 Change Log
 ----------
 
-#### 2026-09-09 v4.1.0
+#### 2026-11-29 v4.1.1
+Bug fixes:
+* Download by horizontal and vertical indices fixed
+
+
+#### 2026-11-17 v4.1.0
 Bug fixes:
 * Stacking was failing if a table did not appear in the variables file; now attempts to infer data types
 * Enabled cloud mode for large per-sample files (microbe community, reaeration, etc)

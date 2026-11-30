@@ -1,3 +1,12 @@
+# version 4.1.1
+
+Released 2026-11-29
+
+Bug fixes:
+* Download by horizontal and vertical indices is fixed
+
+
+
 # version 4.1.0
 
 Released 2026-11-18
